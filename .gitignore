@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+target/
+.gemini/
+*.zip
+*.exe
+*.bak
+*.csv
+tmp/
+*.pak
+/electron-dist/
